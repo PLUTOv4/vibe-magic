@@ -1,0 +1,15 @@
+node_modules/
+*.tmp-*
+*.log
+# build output, in case the repository is cloned straight into the VibeMagic folder
+/app/
+/WorkFlow/
+/VibeMagic.exe
+/VibeMagic.lnk
+# local secrets must never be committed
+.env
+.env.*
+# generated at build time from src/ + i18n/
+/src-ko/
+# single-file build (node scripts/build.js portable)
+/dist/

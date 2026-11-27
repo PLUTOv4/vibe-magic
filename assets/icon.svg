@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Vibe Magic: two offset half discs -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#f3f2ef"/>
+  <path d="M121 48 A70 70 0 0 0 121 188 Z" fill="#151515"/>
+  <path d="M135 68 A70 70 0 0 1 135 208 Z" fill="#151515"/>
+</svg>

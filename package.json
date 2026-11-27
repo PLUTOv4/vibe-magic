@@ -1,0 +1,19 @@
+{
+  "name": "vibe-magic",
+  "productName": "Vibe Magic",
+  "version": "1.1.2",
+  "description": "A node-based planning IDE for Windows: design the program as nodes and let an AI coding tool write the code over MCP",
+  "main": "electron/main.js",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/build.js dev",
+    "build": "node scripts/build.js",
+    "portable": "node scripts/build.js portable",
+    "mcp": "node mcp/server.js"
+  },
+  "author": "PLUTOv4 (https://github.com/PLUTOv4)",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}
